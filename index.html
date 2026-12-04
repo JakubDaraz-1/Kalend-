@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="cs">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Společný kalendář</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+        <div><p class="eyebrow">PROSTOR PRO SPOLEČNÉ PLÁNY</p><h1>Společný kalendář<span class="version">1 / 5</span></h1></div>
+        
+    </header>
+    <main>
+        <div class="toolbar">
+            <div class="navigation"><button id="previous" aria-label="Předchozí období">←</button><button id="today">Dnes</button><button id="next" aria-label="Další období">→</button><h2 id="period"></h2></div>
+            <div class="controls"> </div>
+        </div>
+        
+        <p id="status" role="status" aria-live="polite"></p>
+        <div class="workspace"><div><div id="calendar" class="calendar"></div><footer id="legend" class="legend"></footer></div>
+            <aside><p class="eyebrow">VYBRANÝ DEN</p><h2 id="day-title"></h2><div id="day-events"></div><p class="local-note">Osobní pracovní prostor. Data se nesdílejí mezi zařízeními.</p></aside>
+        </div>
+    </main>
+    <dialog id="event-dialog" aria-labelledby="event-heading">
+        <h2 id="event-heading"></h2><p id="event-info"></p><p id="event-message" role="status"></p>
+        
+        <button id="close-event" type="button">Zavřít</button>
+    </dialog>
+    
+</body>
+</html>

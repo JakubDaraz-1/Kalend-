@@ -1,0 +1,292 @@
+/* Základní vzhled prvních dvou etap. */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    color: #17283e;
+    background: #f5f7fa;
+    min-width: 1100px;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    padding: 7px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    background: white;
+    color: inherit;
+}
+
+button:hover {
+    background: #e9effa;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 2px;
+}
+
+h1 {
+    margin: 6px 0 20px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+p {
+    line-height: 1.5;
+}
+
+.topbar,
+.toolbar,
+.navigation,
+.controls,
+.actions,
+.form-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.topbar,
+.toolbar {
+    justify-content: space-between;
+}
+
+.workspace {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) 260px;
+    gap: 20px;
+}
+
+.calendar {
+    display: grid;
+    gap: 14px;
+}
+
+.month-card {
+    background: white;
+    border: 1px solid #dbe2eb;
+    padding: 12px;
+    border-radius: 8px;
+    min-width: 0;
+}
+
+.month-card h3 {
+    margin: 0 0 10px;
+}
+
+.month-card h3 button {
+    border: 0;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+.month-grid {
+    display: grid;
+    grid-template-columns: repeat(7,minmax(0,1fr));
+}
+
+.weekday {
+    padding: 8px 0;
+    text-align: center;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.day,
+.empty {
+    min-height: 100px;
+    border: 1px solid #edf0f5;
+    padding: 3px;
+    min-width: 0;
+}
+
+.day-number {
+    display: block;
+    padding: 3px;
+    border: 0;
+    font-size: 12px;
+}
+
+.event-mark {
+    display: block;
+    width: 100%;
+    text-align: left;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: white;
+    border: 0;
+    padding: 3px;
+    margin-top: 2px;
+    font-size: 12px;
+}
+
+.event-mark:hover {
+    filter: brightness(.85);
+}
+
+.today .day-number {
+    background: #17283e;
+    color: white;
+    border-radius: 50%;
+}
+
+.selected {
+    outline: 2px solid #2563eb;
+    outline-offset: -2px;
+}
+
+.more {
+    font-size: 11px;
+    border: 0;
+    padding: 1px;
+}
+
+aside {
+    background: white;
+    padding: 18px;
+    border-radius: 8px;
+    align-self: start;
+}
+
+.agenda-item {
+    border-left: 3px solid;
+    padding: 8px;
+    margin: 14px 0;
+}
+
+.agenda-item button {
+    text-align: left;
+    border: 0;
+    padding: 0;
+    font-weight: bold;
+}
+
+.agenda-item p {
+    font-size: 13px;
+    margin: 6px 0;
+}
+
+.legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.legend strong {
+    width: 100%;
+}
+
+.legend-item {
+    border-left: 5px solid;
+    font-size: 12px;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color: #6b7e95;
+}
+
+.version {
+    font-size: 12px;
+    margin-left: 20px;
+    color: #6b7e95;
+}
+
+.local-note {
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 24px;
+}
+
+#status {
+    min-height: 24px;
+    color: #8a3414;
+}
+
+dialog {
+    width: 580px;
+    max-height: 90vh;
+    overflow: auto;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 26px;
+}
+
+dialog::backdrop {
+    background: #0f172a66;
+}
+
+#event-info {
+    white-space: pre-wrap;
+    font-size: 13px;
+}
+
+label {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 13px;
+}
+
+input:not([type=checkbox]),
+textarea,
+select {
+    display: block;
+    padding: 8px;
+    width: 100%;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+input[type=color] {
+    height: 39px;
+}
+
+.form-row > label {
+    flex: 1;
+    min-width: 0;
+}
+
+.actions {
+    margin: 16px 0;
+}
+
+.primary {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+.primary:hover {
+    background: #1d4ed8;
+}
+
+.danger {
+    color: #b91c1c;
+}
+
+[hidden] {
+    display: none !important;
+}
